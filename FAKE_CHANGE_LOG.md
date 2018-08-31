@@ -13,3 +13,4 @@
 2018-08-29 15:31:49 +0000 - update docs
 2018-08-29 12:37:14 +0000 - update docs
 2018-08-29 08:22:20 +0000 - improve function
+2018-08-31 09:29:24 +0000 - improve function
