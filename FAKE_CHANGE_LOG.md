@@ -80,3 +80,4 @@
 2018-11-04 19:46:15 +0000 - improve function
 2018-11-18 20:22:37 +0000 - update docs
 2018-11-18 09:46:28 +0000 - improve function
+2018-11-18 12:39:35 +0000 - refactor module
